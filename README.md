@@ -711,4 +711,14 @@ APPROVED ARCHITECTURE REQUIREMENT
 
 Implementation, testing and verification are required before any capability can be described as production-ready.
 
-ZARQO — Built for Excellence. Designed for the World.
+ZARQO — Built for Excellence. Designed for the World.ZARQO/
+├── README.md
+├── apps/
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── WEB-DESIGN-SYSTEM.md
+│   └── BACKEND-ENGINEERING-AND-API.md
+├── web/
+├── android/
+├── backend/
+└── tests/
