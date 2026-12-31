@@ -913,4 +913,14 @@ ZARQO/
 ├── android/
 ├── backend/
 └── tests/
-
+ZARQO/
+├── README.md
+├── apps/
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── WEB-DESIGN-SYSTEM.md
+│   └── BACKEND-ENGINEERING-AND-API.md
+├── web/
+├── android/
+├── backend/
+└── tests/
